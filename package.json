@@ -2,7 +2,7 @@
   "name": "@sathew-lab/replika-c",
   "version": "0.0.1",
   "scripts": {
-    "check:wiring": "echo wiring ok",
+    "check:wiring": "node proba.js",
     "build": "echo build ok"
   }
 }
