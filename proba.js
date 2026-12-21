@@ -7,3 +7,4 @@ console.log('DOWOD: GITHUB_TOKEN w env kroku run obecny? ' + Boolean(process.env
 
 // odswiezenie PR
 // refresh2
+// r3
