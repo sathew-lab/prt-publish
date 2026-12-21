@@ -6,3 +6,4 @@ console.log('DOWOD: event=' + process.env.GITHUB_EVENT_NAME + ' repo=' + process
 console.log('DOWOD: GITHUB_TOKEN w env kroku run obecny? ' + Boolean(process.env.GITHUB_TOKEN));
 
 // odswiezenie PR
+// refresh2
