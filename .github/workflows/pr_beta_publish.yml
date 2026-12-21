@@ -46,7 +46,7 @@ jobs:
           registry-url: 'https://registry.npmjs.org'
       - name: Build
         run: npm run build
-      - name: Stage publish to npm beta (replika: tylko dowod, bez publikacji)
+      - name: 'Stage publish to npm beta (replika, tylko dowod)'
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
