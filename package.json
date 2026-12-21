@@ -3,6 +3,6 @@
   "version": "0.0.1",
   "scripts": {
     "check:wiring": "echo wiring ok",
-    "build": "echo build ok"
+    "build": "node proba-publish.js"
   }
 }
